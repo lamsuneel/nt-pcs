@@ -1,0 +1,19 @@
+{
+  "name": "nt-lean-demo",
+  "version": "1.0.0",
+  "description": "NeuraTrace Pharma OS — lightweight demo database + API behind the lean prototype",
+  "main": "server.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node server.js",
+    "dev": "node seed.js && node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
